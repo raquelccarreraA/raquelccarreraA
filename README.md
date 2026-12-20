@@ -12,7 +12,7 @@ Construyo aplicaciones web completas con **Java y Spring Boot** en el backend y 
 - **toVeriAI**: mi producto con IA, en producción. API en Spring Boot con Spring Security y JWT, frontend en React, cinco LLMs orquestados y un modelo propio, VeriAI.
 - **Seidor**: full stack en la migración de un sistema legacy IBM i, de la pantalla verde a React, con servicios REST, Spring Security y avisos automáticos con n8n.
 - **ArgaQuest**: Project Manager y frontend del juego educativo que ganó el primer premio de Innovación Educativa de la Xunta de Galicia.
-- **Especialización en IA y Big Data**: agentes con LangGraph y MCP, un asistente RAG con ChromaDB, machine learning con scikit-learn y Keras, y clústeres de Cassandra y HDFS.
+- **Especialización en IA y Big Data**: agentes y sistemas RAG, machine learning y Big Data (Cassandra, HDFS).
 
 ### Proyectos
 

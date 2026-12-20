@@ -12,7 +12,7 @@ Construyo aplicaciones web completas con **Java y Spring Boot** en el backend y 
 - **toVeriAI**: mi producto con IA, en producción. API en Spring Boot con Spring Security y JWT, frontend en React, cinco LLMs orquestados y un modelo propio, VeriAI.
 - **Seidor**: full stack en la migración de un sistema legacy IBM i, de la pantalla verde a React, con servicios REST, Spring Security y avisos automáticos con n8n.
 - **ArgaQuest**: Project Manager y frontend del juego educativo que ganó el primer premio de Innovación Educativa de la Xunta de Galicia.
-- **Especialización en IA y Big Data**: agentes y sistemas RAG, machine learning y Big Data (Cassandra, HDFS).
+- **Especialización en IA y Big Data**: agentes y sistemas RAG, machine learning, pipelines de datos y sistemas distribuidos (PostgreSQL, Redis, MongoDB, Cassandra, S3, HDFS).
 
 ### Proyectos
 
@@ -43,7 +43,7 @@ Construyo aplicaciones web completas con **Java y Spring Boot** en el backend y 
   <img src="https://skillicons.dev/icons?i=java,spring,react,js,python,sklearn,tensorflow,mysql,mongodb,docker,git&theme=light" alt="Java, Spring, React, JavaScript, Python, scikit-learn, TensorFlow, MySQL, MongoDB, Docker, Git" height="36">
 </picture>
 
-<sub>También: Spring Security · JWT · JPA/Hibernate · JUnit · Mockito · DB2 · RPG FREE · n8n · LangChain · LangGraph · MCP · RAG · Hugging Face · Ollama · Pandas · Cassandra · HDFS · Scrum</sub>
+<sub>También: Spring Security · JWT · JPA/Hibernate · JUnit · Mockito · DB2 · RPG FREE · n8n · LangChain · LangGraph · MCP · RAG · Hugging Face · Ollama · Pandas · PostgreSQL · Redis · Cassandra · HDFS · Scrum</sub>
 
 ### Contacto
 

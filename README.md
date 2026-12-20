@@ -39,11 +39,11 @@ Construyo aplicaciones web completas con **Java y Spring Boot** en el backend y 
 ### Tecnologías
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,react,js,python,sklearn,tensorflow,mysql,mongodb,docker,git&theme=dark">
-  <img src="https://skillicons.dev/icons?i=java,spring,react,js,python,sklearn,tensorflow,mysql,mongodb,docker,git&theme=light" alt="Java, Spring, React, JavaScript, Python, scikit-learn, TensorFlow, MySQL, MongoDB, Docker, Git" height="36">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,react,js,python,mysql,docker,git&theme=dark">
+  <img src="https://skillicons.dev/icons?i=java,spring,react,js,python,mysql,docker,git&theme=light" alt="Java, Spring, React, JavaScript, Python, MySQL, Docker, Git" height="36">
 </picture>
 
-<sub>También: Spring Security · JWT · JPA/Hibernate · JUnit · Mockito · DB2 · RPG FREE · n8n · LangChain · LangGraph · MCP · RAG · Hugging Face · Ollama · Pandas · PostgreSQL · Redis · Cassandra · HDFS · Scrum</sub>
+<sub>También: Spring Security · JWT · JPA/Hibernate · JUnit · Mockito · DB2 · RPG FREE · n8n · Ollama · Scrum</sub>
 
 ### Contacto
 
